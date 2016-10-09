@@ -14,3 +14,17 @@ An iot assignment to create our own protocol..based on HTTP for ease sake.
 
 ## Command specification
 
+The client(laptop with HTTP-client) sends HTTP-requests to the server (Intel Galileo).  
+Requests are of the format: `http://host:port/command/argument(s)` and are specified below.  
+The server replies with {} default or a JSON-object when more info is required.
+
+
+Posisble values for `command` and `arguments` are specified below.
+
+| Command       | Arguments     | Description|
+| ------------- |---------------| -----------|
+| led           | /on/{id}      | Turns the led with id {id} on. |
+| led           | /off/{id}     | Turns the led with id {id} off. |
+| zebra stripes | are neat      |    $1 |
+
+
