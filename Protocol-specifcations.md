@@ -21,10 +21,10 @@ The server replies with {} default or a JSON-object when more info is required.
 
 Posisble values for `command` and `arguments` are specified below.
 
-| Command       | Arguments     | Description|
-| ------------- |---------------| -----------|
-| led           | /on/{id}      | Turns the led with id {id} on. |
-| led           | /off/{id}     | Turns the led with id {id} off. |
-| zebra stripes | are neat      |    $1 |
+| Command       | Arguments     | Description| Reply body |
+| ------------- |---------------|------------|--------|
+| led           | /on/{id}      | Turns the led with id {id} on. | "ok" when action is executed successfully. "error" when led with id {id} is not found. |
+| led           | /off/{id}     | Turns the led with id {id} off. | "ok" when action is executed successfully. "error" when led with id {id} is not found. |
+| other commands... | {}     |    {} |    {} |
 
 
