@@ -1,7 +1,7 @@
 # SuperDuperProtocol
 An iot assignment to create our own protocol..based on HTTP for ease sake.
 
-## terms
+## Actors & practices
 **Server:** Intel Galileo iot device with HTTP-server.
 
 **Client:** Laptop with HTTP-client.
