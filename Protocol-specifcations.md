@@ -22,12 +22,16 @@ Requests are of the format: `http://host:port/command/argument(s)` and are speci
 The server replies with {} default or a JSON-object when more info is required.
 
 
-Posisble values for `command` and `arguments` are specified below.
+Posisble values for `command` and `arguments` are specified below, grouped per target component.
+
+### LED controls
 
 | Command       | Arguments     | Description| Reply body |
 | ------------- |---------------|------------|--------|
 | led           | /on/{id}      | Turns the led with id {id} on. | "ok" when action is executed successfully. "error" when led with id {id} is not found. |
 | led           | /off/{id}     | Turns the led with id {id} off. | "ok" when action is executed successfully. "error" when led with id {id} is not found. |
+
+### Other components
 | other commands... | {}     |    {} |    {} |
 
 
