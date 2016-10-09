@@ -12,3 +12,5 @@ An iot assignment to create our own protocol..based on HTTP for ease sake.
 
 **Client development** based on the Arduino ide samples for HTTP-server.
 
+## Command specification
+
