@@ -14,7 +14,7 @@ An iot assignment to create our own protocol..based on HTTP for ease sake.
 
 ## Command specification
 
-The client(laptop with HTTP-client) sends HTTP-requests to the server (Intel Galileo).  
+The client device (laptop with HTTP-client) sends HTTP-requests to the server (Intel Galileo).  
 Requests are of the format: `http://host:port/command/argument(s)` and are specified below.  
 The server replies with {} default or a JSON-object when more info is required.
 
