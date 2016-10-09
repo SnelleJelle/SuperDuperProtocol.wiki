@@ -10,7 +10,7 @@ An iot assignment to create our own protocol..based on HTTP for ease sake.
 
 **Protocol** uses HTTP body and URL to specify commands and arguments.
 
-**Client development** based on the Arduino ide samples for HTTP-server.
+**Server development** based on the Arduino ide samples for HTTP-server.
 
 ## Command specification
 
