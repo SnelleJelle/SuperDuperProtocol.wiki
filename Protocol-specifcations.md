@@ -1,6 +1,9 @@
 # SuperDuperProtocol
 An iot assignment to create our own protocol..based on HTTP for ease sake.
 
+## HTTP
+This protocol uses HTTP which in turn uses TCP/IP for connection handling and reliability. HTTP is a reliable and common protocol, it has client and server implementations in every programming language. I use HTTP because it is easy to work with and I'm a lazy person. _Let's not reinvent the wheel..._
+
 ## Actors & practices
 **Server:** Intel Galileo iot device with HTTP-server.
 
