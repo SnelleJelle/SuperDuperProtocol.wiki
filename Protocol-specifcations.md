@@ -9,7 +9,7 @@ This protocol uses HTTP which in turn uses TCP/IP for connection handling and re
 
 **Client:** Laptop with HTTP-client.
 
-**Connection:** Both devices are connected to the same WIFI-network.
+**Connection:** Both devices are connected to the same LAN with a network cable.
 
 **Protocol** uses HTTP body and URL to specify commands and arguments.
 
