@@ -21,7 +21,6 @@ The client device (laptop with HTTP-client) sends HTTP-requests to the server (I
 Requests are of the format: `http://host:port/command/argument(s)` and are specified below.  
 The server replies with {} default or a JSON-object when more info is required.
 
-
 Posisble values for `command` and `arguments` are specified below, grouped per target component.
 
 ### LED controls
@@ -32,6 +31,8 @@ Posisble values for `command` and `arguments` are specified below, grouped per t
 | led           | /off/{id}     | Turns the led with id {id} off. | "ok" when action is executed successfully. "error" when led with id {id} is not found. |
 
 ### Other components
+| Command       | Arguments     | Description| Reply body |
+| ------------- |---------------|------------|--------|
 | other commands... | {}     |    {} |    {} |
 
 
