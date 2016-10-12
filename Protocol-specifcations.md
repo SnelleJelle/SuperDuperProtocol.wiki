@@ -6,10 +6,13 @@ An iot assignment to create our own protocol ...based on HTTP for ease sake.
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
 
 - [SuperDuperProtocol](#superduperprotocol)
+	- [Table of contents](#table-of-contents)
 	- [HTTP](#http)
 	- [Actors & practices](#actors-practices)
 	- [Command specification](#command-specification)
-		- [LED controls](#led-controls)
+		- [Led controls](#led-controls)
+		- [Servo controls](#servo-controls)
+		- [Distance sensor controls](#distance-sensor-controls)
 		- [Other components](#other-components)
 
 <!-- /TOC -->
@@ -36,14 +39,26 @@ The client device (laptop with HTTP-client) sends HTTP-requests to the server (I
 Requests are of the format: `http://host:port/command/argument(s)` and are specified below.<br>
 The server replies with {} default or a JSON-object when more info is required.
 
-Posisble values for `command` and `arguments` are specified below, grouped per target component.
+Possible values for `command` and `arguments` are specified below, grouped per target component.
 
-### LED controls
-
+### Led controls
 Command | Arguments | Description                     | Reply body
---------|-----------|---------------------------------|---------------------------------------------------------------------------------------
+------- | --------- | ------------------------------- | --------------------------------------------------------------------------------------
 led     | /on/{id}  | Turns the led with id {id} on.  | "ok" when action is executed successfully. "error" when led with id {id} is not found.
 led     | /off/{id} | Turns the led with id {id} off. | "ok" when action is executed successfully. "error" when led with id {id} is not found.
+
+### Servo controls
+
+Command | Arguments | Description                       | Reply body
+------- | --------- | --------------------------------- | ----------------------------------------------------------------------------------------
+servo   | /on/{id}  | Turns the servo with id {id} on.  | "ok" when action is executed successfully. "error" when servo with id {id} is not found.
+servo   | /off/{id} | Turns the servo with id {id} off. | "ok" when action is executed successfully. "error" when servo with id {id} is not found.
+
+### Distance sensor controls
+
+Command        | Arguments | Description                       | Reply body
+-------------- | --------- | --------------------------------- | ----------------
+distance_sensor | /read/{id}  |Reads the distance from distance sensor with id {id}  | {distance} when action is executed successfully. "error" when distance sensor with id {id} is not found.
 
 ### Other components
 
