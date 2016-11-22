@@ -59,7 +59,8 @@ Command | Arguments | Description                       | Reply body
 ------- | --------- | --------------------------------- | ----------------------------------------------------------------------------------------
 wheel   | /forward/{id}  | Turns the wheel with id {id} forwards.  | "ok" when action is executed successfully. "error" when wheel with id {id} is not found.
 wheel   | /backward/{id}  | Turns the wheel with id {id} backwards.  | "ok" when action is executed successfully. "error" when wheel with id {id} is not found.
-wheel   | /off/{id} | Turns the wheel with id {id} off. | "ok" when action is executed successfully. "error" when wheel with id {id} is not found.
+wheel   | /stop/{id} | Turns the wheel with id {id} off. | "ok" when action is executed successfully. "error" when wheel with id {id} is not found.
+wheel   | /fullstop | Stops all wheels | "ok" when action is executed successfully. "error" when no wheels are found.
 
 ### Distance sensor controls
 
