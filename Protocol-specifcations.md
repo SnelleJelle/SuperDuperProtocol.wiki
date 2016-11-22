@@ -71,4 +71,4 @@ distance_sensor | /read/{id}  |Reads the distance from distance sensor with id {
 
 Command           | Arguments | Description | Reply body
 ----------------- | --------- | ----------- | ----------
-connect           | device IPv4 address in XXX.XXX.XXX.XXX notation | initialises a connection to the device with the given address | "connected" when sucessfully connected, nothing when connection failed.
+connect           | /to/{ipv4} | Initialises a connection to the device with the given address {ipv4} in IPv4 notation | "connected" when sucessfully connected, nothing when connection failed.
