@@ -9,11 +9,12 @@ An iot assignment to create our own protocol ...based on HTTP for ease sake.
 	- [Table of contents](#table-of-contents)
 	- [HTTP](#http)
 	- [Actors & practices](#actors-practices)
-	- [Command specification](#command-specification)
+	- [Robot Command specification](#robot-command-specification)
+		- [List connected devices](#list-connected-devices)
 		- [Led controls](#led-controls)
-		- [Servo controls](#servo-controls)
+		- [Wheel (driving) controls](#wheel-driving-controls)
 		- [Distance sensor controls](#distance-sensor-controls)
-		- [Other components](#other-components)
+		- [Connection controls](#connection-controls)
 
 <!-- /TOC -->
 
