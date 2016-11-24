@@ -52,6 +52,7 @@ Command | Arguments | Description
 ------- | --------- | ------------------------------- 
 led     | /on/{id}  | Turns the led with id {id} on.  
 led     | /off/{id} | Turns the led with id {id} off. 
+led     | /toggle/{id} | Toggles the led with id {id} on or off. 
 
 ### Wheel (driving) controls
 
