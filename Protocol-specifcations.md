@@ -61,7 +61,6 @@ Command | Arguments | Description
 wheel   | /forward/{id}  | Turns the wheel with id {id} forwards.  
 wheel   | /backward/{id}  | Turns the wheel with id {id} backwards.  
 wheel   | /stop/{id} | Turns the wheel with id {id} off. 
-wheel   | /fullstop | Stops all wheels 
 
 ### Distance sensor controls
 
